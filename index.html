@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>App de Gastos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="registro" class="centrado">
+  <h1>Bienvenido al Grupo de Gastos</h1>
+  <input id="nombre" type="text" placeholder="Nombre">
+  <input id="apellido" type="text" placeholder="Apellido">
+  <div class="botones">
+    <button id="crearGrupo">Crear Grupo</button>
+    <button id="unirseGrupo">Unirse a Grupo</button>
+  </div>
+</div>
+
+<div id="principal" class="hidden">
+  <div class="top-bar">
+    <button id="calendarioBtn">Calendario</button>
+    <button id="mesTerminado">Mes Terminado?</button>
+    <div id="totalGastos" class="total-circle">0</div>
+  </div>
+
+  <div class="gastos-container">
+    <div class="grid-header">
+      <div>Nombre del gasto</div>
+      <div>Valor del gasto</div>
+    </div>
+    <div id="gastos"></div>
+    <button id="agregarGasto">Agregar Gasto</button>
+  </div>
+
+  <div id="resumenSemana">
+    <h2>Resumen de la semana</h2>
+    <div id="detalleSemana"></div>
+  </div>
+</div>
+
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-app-compat.js"></script>
+<script src="https://www.gstatic.com/firebasejs/9.23.0/firebase-database-compat.js"></script>
+<script src="firebase-config.js"></script>
+<script src="app.js"></script>
+
+</body>
+</html>
